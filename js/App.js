@@ -524,7 +524,7 @@ function goBack()
 
 function proceedPayment(total)
 {
-	let cardDiv=`<img src="images/visalogo.jpeg"><img src="images/Mastercard.png"><img src="images/Atm.png"><img src="images/sbi.jpg">`
+	let cardDiv=`<img src="images/visalogo.jpeg"><img src="images/MasterCard.png"><img src="images/Atm.png"><img src="images/sbi.jpg">`
 	cardDiv+=`<H4 style="margin:10px auto auto auto">Amount Payable:₹${total}</H4>`
 	
 	cardDiv+=`<div style="width:auto;margin:auto;"><div style="float:left;margin:10px auto auto auto;"><label>Card Number:</label><input type="text" style="width:50px;text-align:center;" maxlength="4">-<input type="text" style="width:50px;text-align:center;" maxlength="4">-<input type="text" style="width:50px;text-align:center;" maxlength="4">-<input type="text" style="width:50px;text-align:center;" maxlength="4"></div>`
