@@ -1,0 +1,199 @@
+[
+{
+"filter_id":1, 
+"products":[{
+             "product_id":10,
+             "product_name":"Bean bag",
+             "imgSrc":"images/home application/bean bag.webp",
+             "price":2500
+             },
+             {
+             "product_id":11,
+             "product_name":"Bed",
+             "imgSrc":"images/home application/bed.webp",
+             "price":8500
+             },
+             {
+             "product_id":13,
+             "product_name":"Door Curtain",
+             "imgSrc":"images/home application/door curtain.webp",
+             "price":1500
+             },
+             {
+             "product_id":14,
+             "product_name":"Door mat",
+             "imgSrc":"images/home application/door mat.jpeg",
+             "price":400
+             },
+             {
+             "product_id":15,
+             "product_name":"Washing Machine",
+             "imgSrc":"images/home application/washing machine.webp",
+             "price":25000
+             },
+             {
+             "product_id":16,
+             "product_name":"Electric Induction",
+             "imgSrc":"images/home application/electric induction.jpg",
+             "price":2000
+             }]
+ },
+ {
+ "filter_id":2,
+ "products":[{
+            "product_id":17,
+            "product_name":"Men Jacket",
+            "imgSrc":"images/clothes/mens wear/jacket.jpg",
+            "price":1500
+            },
+            {
+            "product_id":18,
+            "product_name":"Full hand T Shirt",
+            "imgSrc":"images/clothes/mens wear/full sleeves.webp",
+            "price":999
+            },
+            {
+            "product_id":19,
+            "product_name":"Men Jeans",
+            "imgSrc":"images/clothes/mens wear/jeans.avif",
+            "price":1500
+            },
+            {
+            "product_id":20,
+            "product_name":"Casual shirt",
+            "imgSrc":"images/clothes/mens wear/shirt.webp",
+            "price":1600
+            },
+            {
+            "product_id":21,
+            "product_name":"Men shoes",
+            "imgSrc":"images/clothes/mens wear/shoes.avif",
+            "price":2999
+            },
+            {
+            "product_id":22,
+            "product_name":"Men Watch",
+            "imgSrc":"images/clothes/mens wear/watch.avif",
+            "price":3000
+            }]
+            
+ },
+ {
+ "filter_id":3,
+ "products":[{
+             "product_id":23,
+             "product_name":"Women Jeans",
+             "imgSrc":"images/clothes/womens wear/women jean.webp",
+             "price":900
+             },
+             {
+             "product_id":24,
+             "product_name":"Women Kurti",
+             "imgSrc":"images/clothes/womens wear/women kurti.webp",
+             "price":1200
+             },
+             {
+             "product_id":25,
+             "product_name":"Women Watch",
+             "imgSrc":"images/clothes/womens wear/watch.webp",
+             "price":2000
+             },
+             {
+             "product_id":26,
+             "product_name":"Women Sandals",
+             "imgSrc":"images/clothes/womens wear/womens sandals.webp",
+             "price":2000
+             },
+             {
+             "product_id":27,
+             "product_name":"Women Dress",
+             "imgSrc":"images/clothes/womens wear/women dress.webp",
+             "price":1500
+             },
+             {
+             "product_id":28,
+             "product_name":"Women Bag",
+             "imgSrc":"images/clothes/womens wear/hand bag.webp",
+             "price":600
+             }]
+ },
+ {
+ "filter_id":4,
+ "products":[{
+              "product_id":29,
+              "product_name":"Pasta",
+              "imgSrc":"images/food/pasta.avif",
+              "price":199
+              },
+              {
+              "product_id":30,
+              "product_name":"Dosa",
+              "imgSrc":"images/food/dosa.avif",
+              "price":120
+              },
+              {
+              "product_id":31,
+              "product_name":"Samosa",
+              "imgSrc":"images/food/samosa.avif",
+              "price":50
+              },
+              {
+              "product_id":32,
+              "product_name":"Paneer masala",
+              "imgSrc":"images/food/paneer masala.webp",
+              "price":299
+              },
+              {
+              "product_id":33,
+              "product_name":"Non veg Thali",
+              "imgSrc":"images/food/non veg thali.webp",
+              "price":399
+              },
+              {
+              "product_id":34,
+              "product_name":"Kebab",
+              "imgSrc":"images/food/kebab.jpg",
+              "price":120
+              }]
+ },
+ {
+ "filter_id":5,
+ "products":[{
+              "product_id":35,
+              "product_name":"Iphone",
+              "imgSrc":"images/mobiles/iphone.webp",
+              "price":128000
+              },
+              {
+              "product_id":36,
+              "product_name":"One Plus",
+              "imgSrc":"images/mobiles/oneplus.webp",
+              "price":23000
+              },
+              {
+              "product_id":37,
+              "product_name":"Oppo",
+              "imgSrc":"images/mobiles/oppo.webp",
+              "price":15500
+              },
+              {
+              "product_id":38,
+              "product_name":"Samsung",
+              "imgSrc":"images/mobiles/samsung.webp",
+              "price":86000
+              },
+              {
+              "product_id":39,
+              "product_name":"Vivo",
+              "imgSrc":"images/mobiles/vivo.jpg",
+              "price":26000
+              },
+              {
+              "product_id":40,
+              "product_name":"Moto",
+              "imgSrc":"images/mobiles/moto.webp",
+              "price":29500
+              }]
+ 
+}
+]

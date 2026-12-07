@@ -1,0 +1,326 @@
+          
+         body
+         {
+            background-image: url("../images/BACKGROUNDIMG.jpg");
+            
+        
+         }
+         header 
+         {
+            box-sizing:border-box;
+         }
+        
+            .myRow 
+            {
+                width:750px;
+                height:auto;
+                margin:auto;
+                padding:0px;
+                background-color:#d0f7f3;
+                border-width:0px 2px 2px 2px;
+                border-color:red;
+                border-style:solid;
+                box-sizing:border-box;
+            
+                
+
+            }
+
+            #demo .carousel-inner
+            {
+                width:750px;
+                height:auto;
+                
+            }
+            .carousel-item 
+            {
+                width:750px;
+                height:auto;
+                margin:auto;
+                text-align:center;
+                padding:20px;
+                box-sizing:border-box;
+            }
+
+            .carousel-item img 
+            {
+                width:320px;
+                height:300px;
+                object-fit:cover;
+                margin-bottom:10px;
+                margin-right:10px;
+                
+                
+            }
+            nav  
+            {
+                width:750px;
+                margin:auto;
+                border:2px solid red;
+                
+            }
+
+            header 
+            {
+                width:750px;
+                height:180px;
+                background-image:linear-gradient(to bottom right,red,orange,yellow);
+                border-width:2px 2px 0px 2px;
+                border-color:red;
+                border-style:solid;
+                margin:auto;
+                margin-top:70px;
+            }
+
+            footer
+            {
+                 width:750px;
+                height:50px;
+                background-image:linear-gradient(to bottom right,red,orange,yellow);
+                border-width:2px 2px 0px 2px;
+                border-color:red;
+                border-style:solid;
+                text-align: right;
+                font-style: normal;
+                padding-right: 20px;
+                box-sizing: border-box;
+                margin:auto;
+            }
+
+            .myRow 
+            {
+                width:750px;
+                margin:auto;
+                height:auto;
+            }
+        
+            #flexOutput
+{
+	padding:0px;
+}
+
+#flexContainer
+{
+	height:530px;
+	overflow-y:auto;
+	position:fixed;
+	top:0px;
+	right:10px;
+	display:flex;
+	flex-direction:column;
+	width:340px;
+	padding:0px;
+	box-sizing:border-box;
+	z-index:4;
+	
+}
+
+#flexContainer H2
+{
+	align-self:flex-start;
+	color:red;
+	margin:0px;
+	padding:0px;
+	width:320px;
+	
+}
+
+#flexContainer div
+{
+	width:320px;
+	border:1px solid red;
+	border-radius:3%;
+	background-image:linear-gradient(to right bottom,red,yellow,orange);
+	height:160px;
+	padding:20px;
+	box-sizing:border-box;
+	margin:0px;
+	
+}
+
+#flexContainer hr
+{
+	margin:0px;
+	padding:0px;
+}
+
+#flexContainer button
+{
+	float:right;
+	margin:auto 5px auto auto;
+}
+
+#flexContainer #buttons
+{
+	padding:0px;
+	height:auto;
+}
+
+#finalBill
+{
+	padding:0px;
+	width:550px;
+	overflow-x:auto;
+	border-radius:3%;
+	box-sizing:border-box;
+	height:auto;
+	overflow-y:auto;
+	position:fixed;
+    top:100px;
+    left:500px;
+    z-index:5;
+    display:none;	
+	
+}
+
+#finalBill #bankInfo
+{
+	width:550px;
+	height:215px;
+	overflow-x:auto;
+	display:none;
+	padding:15px;
+	box-sizing:border-box;
+	border:1px solid black;
+	border-radius:3%;
+	margin:auto;
+}
+
+#bankInfo img
+{
+	width:30px;
+	margin:auto auto auto 15px;
+}
+
+
+#finalBill #billTable
+{
+	width:550px;
+	height:320px;
+	overflow-x:auto;
+	background-color:#870707;
+	border-radius:3%;
+    padding:0px;
+    overflow-y:auto;
+    border:1px solid white;
+    box-sizing:border-box;
+    margin:auto;
+    
+}
+
+#finalBill h2
+{
+	margin:auto;
+	padding:0px;
+	color:white;
+	
+}
+
+#bankInfo input[type="text"]
+{
+	border-radius:4px;
+	border:1px solid black;
+}
+
+#bankInfo input[type="password"]
+{
+	border-radius:4px;
+}
+
+.table-product-heading
+{
+	width:140px;
+	height:50px;
+	padding:20px;
+	box-sizing:border-box;
+	color:white;
+	text-align:center;
+}
+
+.table-items-heading
+{
+	width:50px;
+	height:50px;
+	padding:20px;
+	box-sizing:border-box;
+	color:white;
+	text-align:center;
+}
+
+.table-product-content
+{
+	width:140px;
+	height:140px;
+	padding:20px;
+	box-sizing:border-box;
+	text-align:center;
+}
+
+.table-product-items
+{
+	width:50px;
+	height:140px;
+	text-align:center;
+	padding:20px;
+	box-sizing:border-box;
+	color:white;
+}
+
+.table-product-total
+{
+	width:70px;
+	padding:20px;
+	text-align:center;
+	height:140px;
+	box-sizing:border-box;
+	color:white;
+}
+
+.table-total-heading
+{
+	width:70px;
+	height:50px;
+	padding:20px;
+	box-sizing:border-box;
+	color:white;
+	text-align:center;
+}
+
+#billTable table
+{
+	width:auto;
+	height:auto;
+	margin:auto;
+	border:1px solid white;
+	border-collapse:collapse;
+}
+#billTable th,td
+{
+	color:white;
+	border:1px solid white;
+	font-weight:600;
+}
+
+#finalBill #buttons2
+{
+	width:550px;
+	overflow-x:auto;
+	height:50px;
+	padding:0px;
+	box-sizing:border-box;
+	
+}
+
+#buttons2 #backToCart
+{
+	float:left;
+	margin:0px auto 0px 10px;
+	height:50px;
+}
+
+#buttons2 #pay
+{	
+	float:right;
+	margin:0px 10px 0px auto;
+	height:50px;
+}
